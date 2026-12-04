@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+.planner-page {
+  min-height: 100vh;
+  background: #edf6ff;
+  color: #18365b;
+  font-family: Arial, sans-serif;
+}
+
+.planner-navbar {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 15px rgba(20, 60, 100, 0.08);
+}
+
+.planner-navbar h2 {
+  color: #1555a0;
+  margin: 0;
+}
+
+.planner-nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.planner-nav-links a {
+  color: #23476e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.planner-nav-links a:hover {
+  color: #1674d1;
+}
+
+.planner-hero {
+  text-align: center;
+  padding: 65px 20px 35px;
+}
+
+.small-tag {
+  color: #2477c8;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.planner-heading,
+.planner-hero h1 {
+  color: #123f78;
+}
+
+.planner-hero h1 {
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.planner-hero p {
+  color: #61758d;
+  font-size: 16px;
+}
+
+.planner-container {
+  width: min(900px, 92%);
+  margin: 0 auto;
+}
+
+.trip-form-section {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(31, 79, 125, 0.10);
+}
+
+.trip-form-section h2 {
+  color: #174b86;
+  margin-top: 0;
+}
+
+.trip-form-section > p {
+  color: #718198;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #23476e;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #c8def5;
+  border-radius: 9px;
+  background: #f1f7ff;
+  outline: none;
+  font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2879d0;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 28px;
+  background: #1768bd;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.generate-btn:hover {
+  background: #104e94;
+}
+
+.generate-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.planner-error {
+  color: #c62828;
+  margin-top: 18px;
+}
+
+.trip-results {
+  margin-top: 35px;
+  padding: 30px;
+  background: white;
+  border-radius: 18px;
+}
+
+.trip-results > h2:first-child {
+  color: #174b86;
+}
+
+.section-title {
+  color: #174b86;
+  margin-top: 35px;
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.recommendation-card {
+  background: #f3f8ff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(30, 70, 110, 0.08);
+}
+
+.recommendation-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  color: #174b86;
+}
+
+.card-content p {
+  color: #66778b;
+  line-height: 1.5;
+}
+
+.itinerary-list {
+  display: grid;
+  gap: 15px;
+}
+
+.itinerary-card {
+  padding: 18px;
+  border-left: 4px solid #2879d0;
+  background: #f1f7ff;
+  border-radius: 9px;
+}
+
+.itinerary-card h3 {
+  color: #174b86;
+}
+
+.itinerary-card li {
+  margin: 8px 0;
+}
+
+.planner-footer {
+  text-align: center;
+  padding: 35px 15px;
+  margin-top: 50px;
+  background: white;
+  color: #315477;
+}
+
+.planner-footer h2 {
+  color: #1768bd;
+}
+
+@media (max-width: 600px) {
+  .planner-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .planner-nav-links {
+    gap: 15px;
+  }
+
+  .planner-hero h1 {
+    font-size: 28px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trip-form-section {
+    padding: 22px;
+  }
+}
+.map-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.map-section h2 {
+  color: #245477;
+  margin-bottom: 20px;
+}
+
+.map-section iframe {
+  width: 100%;
+  min-height: 350px;
+}

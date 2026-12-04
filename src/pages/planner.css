@@ -1,0 +1,78 @@
+.planner {
+  min-height: 80vh;
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #e0f7fa, #f5f9ff);
+}
+
+.planner h1 {
+  font-size: 38px;
+  color: #123c69;
+  margin-bottom: 10px;
+}
+
+.planner p {
+  color: #555;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.planner form {
+  max-width: 500px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.planner input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.planner button {
+  width: 100%;
+  padding: 15px;
+  background: #078cba;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.planner button:hover {
+  background: #056b91;
+}
+.itinerary {
+  max-width: 700px;
+  margin: 40px auto;
+  text-align: left;
+}
+
+.itinerary h2 {
+  text-align: center;
+  color: #245477;
+}
+
+.day-card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.day-card h3 {
+  color: #168ac2;
+}
+
+.day-card p {
+  line-height: 1.6;
+}
