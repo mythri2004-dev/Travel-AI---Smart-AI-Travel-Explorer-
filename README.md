@@ -1,16 +1,75 @@
-# React + Vite
+✈️ Travel AI – Smart Travel Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌍 About the Project
 
-Currently, two official plugins are available:
+Travel AI – Smart Travel Explorer is an intelligent travel planning website designed to help users explore destinations and plan trips easily.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The platform provides destination information, travel images, and AI-based trip planning features to make travel planning simple and convenient.
 
-## React Compiler
+✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User Registration and Login
+- Explore Different Travel Destinations
+- Destination Images
+- AI-Based Trip Planner
+- Generate Personalized Travel Plans
+- Easy-to-use User Interface
 
-## Expanding the ESLint configuration
+🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Frontend
+
+- React.js
+- HTML
+- CSS
+- JavaScript
+
+Backend
+
+- Python
+- Flask
+
+Database
+
+- MySQL
+
+Tools
+
+- Visual Studio Code
+- Git and GitHub
+
+⚙️ Installation and Setup
+
+1. Clone the repository:
+   
+   "git clone https://github.com/mythri2004-dev/Travel-AI---Smart-AI-Travel-Explorer-.git"
+
+2. Open the project folder in VS Code.
+
+3. Install frontend dependencies:
+   
+   "npm install"
+
+4. Start the React application:
+   
+   "npm run dev"
+
+5. Run the Python Flask backend separately using its requirements and configuration.
+
+🎯 Project Objective
+
+To make travel planning easier through an intelligent platform that helps users discover destinations and generate personalized travel plans.
+
+🚀 Future Enhancements
+
+- Weather Information
+- Hotel Recommendations
+- Budget Estimation
+- Interactive Maps
+- More AI-Powered Travel Features
+
+👩‍💻 Developed By
+
+Mythri Mula
+
+Project: Travel AI – Smart Travel Explorer
